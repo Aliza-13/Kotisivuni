@@ -1,0 +1,14 @@
+
+body {
+    background-color: sandybrown;
+}
+
+h1 {
+    color: brown;
+    font-family: Helvetica;
+}
+
+img {
+    border-radius: 80px;
+    border: 10px solid brown;
+}
